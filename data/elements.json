@@ -1,0 +1,2731 @@
+[
+  {
+    "atomicNumber": 1,
+    "symbol": "H",
+    "name": {
+      "zh": "氢",
+      "en": "Hydrogen"
+    },
+    "atomicMass": 1.008,
+    "category": "nonmetal",
+    "categoryLabel": "非金属",
+    "color": "#e8a87c",
+    "electronConfiguration": "1s¹",
+    "discoveryYear": 1766,
+    "discoverer": "Henry Cavendish",
+    "commonReactions": [
+      "2H₂ + O₂ → 2H₂O",
+      "H₂ + Cl₂ → 2HCl",
+      "N₂ + 3H₂ ⇌ 2NH₃"
+    ],
+    "applications": "氢是宇宙中最丰富的元素，用于氨合成（哈伯法）、石油精炼加氢、燃料电池以及火箭推进剂。液氢是航天发射的重要燃料。",
+    "academicProgress": "从早期的燃素说争议，到同位素氘、氚的发现，再到量子力学对氢原子光谱的精确解释，氢始终是检验物理化学理论的理想模型体系。",
+    "group": 1,
+    "period": 1
+  },
+  {
+    "atomicNumber": 2,
+    "symbol": "He",
+    "name": {
+      "zh": "氦",
+      "en": "Helium"
+    },
+    "atomicMass": 4.0026,
+    "category": "noble-gas",
+    "categoryLabel": "稀有气体",
+    "color": "#7aa2f7",
+    "electronConfiguration": "1s²",
+    "discoveryYear": 1868,
+    "discoverer": "Janssen & Lockyer",
+    "commonReactions": [
+      "He 化学惰性极强，几乎不参与常规反应",
+      "在极端条件下可形成极不稳定的 HeH⁺"
+    ],
+    "applications": "用于低温超导冷却（液氦）、气球与飞艇、潜水混合气、半导体与光纤制造中的保护气氛，以及 MRI 等精密仪器。",
+    "academicProgress": "氦最初在太阳光谱中被发现，是首个在地球外被确认的元素。超流体氦-4 与氦-3 的量子行为持续推动凝聚态物理前沿。",
+    "group": 18,
+    "period": 1
+  },
+  {
+    "atomicNumber": 3,
+    "symbol": "Li",
+    "name": {
+      "zh": "锂",
+      "en": "Lithium"
+    },
+    "atomicMass": 6.94,
+    "category": "alkali-metal",
+    "categoryLabel": "碱金属",
+    "color": "#f07178",
+    "electronConfiguration": "[He] 2s¹",
+    "discoveryYear": 1817,
+    "discoverer": "Johan August Arfwedson",
+    "commonReactions": [
+      "2Li + 2H₂O → 2LiOH + H₂",
+      "2Li + Cl₂ → 2LiCl",
+      "4Li + O₂ → 2Li₂O"
+    ],
+    "applications": "锂离子电池电极材料的核心元素，也用于铝合金强化、精神疾病药物（碳酸锂）以及高温润滑脂。",
+    "academicProgress": "从盐湖与硬岩提锂工艺优化，到固态电解质与富锂正极研究，锂化学正深度重塑能源存储学科。",
+    "group": 1,
+    "period": 2
+  },
+  {
+    "atomicNumber": 4,
+    "symbol": "Be",
+    "name": {
+      "zh": "铍",
+      "en": "Beryllium"
+    },
+    "atomicMass": 9.0122,
+    "category": "alkaline-earth",
+    "categoryLabel": "碱土金属",
+    "color": "#f0c674",
+    "electronConfiguration": "[He] 2s²",
+    "discoveryYear": 1798,
+    "discoverer": "Louis-Nicolas Vauquelin",
+    "commonReactions": [
+      "Be + 2HCl → BeCl₂ + H₂",
+      "Be + 2NaOH + 2H₂O → Na₂[Be(OH)₄] + H₂"
+    ],
+    "applications": "航天与导弹部件的轻质高强合金、X 射线窗口、核反应堆反射层，以及高精度光学与电子封装。",
+    "academicProgress": "铍的对角关系与共价倾向长期挑战“典型离子碱土”模型；其毒性与职业暴露研究推动了工业卫生标准完善。",
+    "group": 2,
+    "period": 2
+  },
+  {
+    "atomicNumber": 5,
+    "symbol": "B",
+    "name": {
+      "zh": "硼",
+      "en": "Boron"
+    },
+    "atomicMass": 10.81,
+    "category": "metalloid",
+    "categoryLabel": "类金属",
+    "color": "#c5e063",
+    "electronConfiguration": "[He] 2s² 2p¹",
+    "discoveryYear": 1808,
+    "discoverer": "Gay-Lussac & Thénard / Davy",
+    "commonReactions": [
+      "4B + 3O₂ → 2B₂O₃",
+      "2B + 3Cl₂ → 2BCl₃",
+      "B₂H₆ + 6H₂O → 2B(OH)₃ + 6H₂"
+    ],
+    "applications": "硼硅玻璃、清洁剂中的硼酸盐、半导体掺杂剂、高强度硼纤维复合材料，以及中子吸收材料。",
+    "academicProgress": "硼烷化学开创了多中心键理论；近年来二维硼烯与硼基二维材料成为表面科学与催化热点。",
+    "group": 13,
+    "period": 2
+  },
+  {
+    "atomicNumber": 6,
+    "symbol": "C",
+    "name": {
+      "zh": "碳",
+      "en": "Carbon"
+    },
+    "atomicMass": 12.011,
+    "category": "nonmetal",
+    "categoryLabel": "非金属",
+    "color": "#e8a87c",
+    "electronConfiguration": "[He] 2s² 2p²",
+    "discoveryYear": null,
+    "discoverer": "远古已知",
+    "commonReactions": [
+      "C + O₂ → CO₂",
+      "C + 2H₂ → CH₄ (催化)",
+      "Fe₂O₃ + 3C → 2Fe + 3CO"
+    ],
+    "applications": "有机物骨架、钢铁冶炼还原剂、活性炭吸附、金刚石刀具，以及石墨烯、碳纳米管等先进材料。",
+    "academicProgress": "从 Kekulé 苯环结构到富勒烯、石墨烯的发现，碳同素异形体不断改写材料化学版图，并催生纳米科技浪潮。",
+    "group": 14,
+    "period": 2
+  },
+  {
+    "atomicNumber": 7,
+    "symbol": "N",
+    "name": {
+      "zh": "氮",
+      "en": "Nitrogen"
+    },
+    "atomicMass": 14.007,
+    "category": "nonmetal",
+    "categoryLabel": "非金属",
+    "color": "#e8a87c",
+    "electronConfiguration": "[He] 2s² 2p³",
+    "discoveryYear": 1772,
+    "discoverer": "Daniel Rutherford",
+    "commonReactions": [
+      "N₂ + 3H₂ ⇌ 2NH₃",
+      "N₂ + O₂ ⇌ 2NO (高温)",
+      "4NH₃ + 5O₂ → 4NO + 6H₂O"
+    ],
+    "applications": "大气主成分、化肥工业原料、惰性保护气、液氮冷却，以及炸药与医药中间体合成。",
+    "academicProgress": "哈伯-博施法使人工固氮成为可能；生物固氮酶机理与温和条件固氮仍是催化化学的核心挑战。",
+    "group": 15,
+    "period": 2
+  },
+  {
+    "atomicNumber": 8,
+    "symbol": "O",
+    "name": {
+      "zh": "氧",
+      "en": "Oxygen"
+    },
+    "atomicMass": 15.999,
+    "category": "nonmetal",
+    "categoryLabel": "非金属",
+    "color": "#e8a87c",
+    "electronConfiguration": "[He] 2s² 2p⁴",
+    "discoveryYear": 1774,
+    "discoverer": "Joseph Priestley / Carl Scheele",
+    "commonReactions": [
+      "2H₂ + O₂ → 2H₂O",
+      "C + O₂ → CO₂",
+      "4Fe + 3O₂ → 2Fe₂O₃"
+    ],
+    "applications": "呼吸与燃烧的关键、钢铁炼钢吹氧、医疗氧气、水处理臭氧工艺，以及火箭液氧氧化剂。",
+    "academicProgress": "氧气发现推动了近代化学革命；臭氧层化学与活性氧物种研究连接了环境科学与生命化学。",
+    "group": 16,
+    "period": 2
+  },
+  {
+    "atomicNumber": 9,
+    "symbol": "F",
+    "name": {
+      "zh": "氟",
+      "en": "Fluorine"
+    },
+    "atomicMass": 18.998,
+    "category": "halogen",
+    "categoryLabel": "卤素",
+    "color": "#ff9f43",
+    "electronConfiguration": "[He] 2s² 2p⁵",
+    "discoveryYear": 1886,
+    "discoverer": "Henri Moissan",
+    "commonReactions": [
+      "H₂ + F₂ → 2HF",
+      "2NaCl + F₂ → 2NaF + Cl₂",
+      "SiO₂ + 4HF → SiF₄ + 2H₂O"
+    ],
+    "applications": "牙膏防龋、聚四氟乙烯（特氟龙）、制冷剂前体、铀浓缩用 UF₆，以及高性能含氟聚合物。",
+    "academicProgress": "氟化学因其极端氧化性长期难于操控；有机氟化学与 ¹⁸F 正电子标记如今是药物化学重要分支。",
+    "group": 17,
+    "period": 2
+  },
+  {
+    "atomicNumber": 10,
+    "symbol": "Ne",
+    "name": {
+      "zh": "氖",
+      "en": "Neon"
+    },
+    "atomicMass": 20.18,
+    "category": "noble-gas",
+    "categoryLabel": "稀有气体",
+    "color": "#7aa2f7",
+    "electronConfiguration": "[He] 2s² 2p⁶",
+    "discoveryYear": 1898,
+    "discoverer": "William Ramsay & Morris Travers",
+    "commonReactions": [
+      "Ne 几乎不形成稳定化合物",
+      "可用于气体放电发光"
+    ],
+    "applications": "霓虹灯与广告招牌、氦氖激光器、深低温制冷工质，以及高电压指示灯。",
+    "academicProgress": "稀有气体化学一度被认为不可能，直至氙氟化合物突破；氖仍主要作为惰性介质与光谱学标准。",
+    "group": 18,
+    "period": 2
+  },
+  {
+    "atomicNumber": 11,
+    "symbol": "Na",
+    "name": {
+      "zh": "钠",
+      "en": "Sodium"
+    },
+    "atomicMass": 22.99,
+    "category": "alkali-metal",
+    "categoryLabel": "碱金属",
+    "color": "#f07178",
+    "electronConfiguration": "[Ne] 3s¹",
+    "discoveryYear": 1807,
+    "discoverer": "Humphry Davy",
+    "commonReactions": [
+      "2Na + 2H₂O → 2NaOH + H₂",
+      "2Na + Cl₂ → 2NaCl",
+      "2Na + O₂ → Na₂O₂"
+    ],
+    "applications": "食盐与化工原料、钠灯照明、有机合成还原剂，以及正在研发的钠离子电池。",
+    "academicProgress": "电解法制钠开启了电化学制备金属的新时代；钠离子电池近年因资源丰富性重新成为储能热点。",
+    "group": 1,
+    "period": 3
+  },
+  {
+    "atomicNumber": 12,
+    "symbol": "Mg",
+    "name": {
+      "zh": "镁",
+      "en": "Magnesium"
+    },
+    "atomicMass": 24.305,
+    "category": "alkaline-earth",
+    "categoryLabel": "碱土金属",
+    "color": "#f0c674",
+    "electronConfiguration": "[Ne] 3s²",
+    "discoveryYear": 1808,
+    "discoverer": "Humphry Davy",
+    "commonReactions": [
+      "2Mg + O₂ → 2MgO",
+      "Mg + 2HCl → MgCl₂ + H₂",
+      "3Mg + N₂ → Mg₃N₂"
+    ],
+    "applications": "轻质合金结构件、烟火与照明剂、抗酸药与膳食补充，以及格氏试剂的核心金属。",
+    "academicProgress": "叶绿素中心镁原子揭示了金属在生命催化中的角色；镁合金腐蚀防护仍是材料工程持续课题。",
+    "group": 2,
+    "period": 3
+  },
+  {
+    "atomicNumber": 13,
+    "symbol": "Al",
+    "name": {
+      "zh": "铝",
+      "en": "Aluminium"
+    },
+    "atomicMass": 26.982,
+    "category": "post-transition",
+    "categoryLabel": "贫金属",
+    "color": "#7fd4be",
+    "electronConfiguration": "[Ne] 3s² 3p¹",
+    "discoveryYear": 1825,
+    "discoverer": "Hans Christian Ørsted",
+    "commonReactions": [
+      "4Al + 3O₂ → 2Al₂O₃",
+      "2Al + 6HCl → 2AlCl₃ + 3H₂",
+      "2Al + Fe₂O₃ → 2Fe + Al₂O₃"
+    ],
+    "applications": "建筑与交通轻量化材料、包装箔、导线、航空航天结构件，以及铝热剂焊接。",
+    "academicProgress": "霍尔-埃鲁法使铝从贵金属变为大宗金属；再生铝与低碳冶炼是当今工业脱碳的关键路径。",
+    "group": 13,
+    "period": 3
+  },
+  {
+    "atomicNumber": 14,
+    "symbol": "Si",
+    "name": {
+      "zh": "硅",
+      "en": "Silicon"
+    },
+    "atomicMass": 28.085,
+    "category": "metalloid",
+    "categoryLabel": "类金属",
+    "color": "#c5e063",
+    "electronConfiguration": "[Ne] 3s² 3p²",
+    "discoveryYear": 1824,
+    "discoverer": "Jöns Jacob Berzelius",
+    "commonReactions": [
+      "Si + O₂ → SiO₂",
+      "Si + 2Cl₂ → SiCl₄",
+      "SiO₂ + 2C → Si + 2CO"
+    ],
+    "applications": "半导体晶圆、太阳能电池、硅橡胶与有机硅、玻璃与混凝土中的主要组分。",
+    "academicProgress": "高纯硅推动了信息时代；二维硅烯、多孔硅光子学以及量子点硅材料仍在快速演进。",
+    "group": 14,
+    "period": 3
+  },
+  {
+    "atomicNumber": 15,
+    "symbol": "P",
+    "name": {
+      "zh": "磷",
+      "en": "Phosphorus"
+    },
+    "atomicMass": 30.974,
+    "category": "nonmetal",
+    "categoryLabel": "非金属",
+    "color": "#e8a87c",
+    "electronConfiguration": "[Ne] 3s² 3p³",
+    "discoveryYear": 1669,
+    "discoverer": "Hennig Brand",
+    "commonReactions": [
+      "P₄ + 5O₂ → P₄O₁₀",
+      "P₄ + 6Cl₂ → 4PCl₃",
+      "Ca₃(PO₄)₂ + 3SiO₂ + 5C → 3CaSiO₃ + 5CO + P₂"
+    ],
+    "applications": "肥料（磷酸盐）、匹配剂与阻燃剂、DNA/ATP 生命骨架元素，以及半导体掺杂。",
+    "academicProgress": "磷化学连接了农业革命与分子生物学；黑磷二维材料与磷光催化近年成为材料化学新焦点。",
+    "group": 15,
+    "period": 3
+  },
+  {
+    "atomicNumber": 16,
+    "symbol": "S",
+    "name": {
+      "zh": "硫",
+      "en": "Sulfur"
+    },
+    "atomicMass": 32.06,
+    "category": "nonmetal",
+    "categoryLabel": "非金属",
+    "color": "#e8a87c",
+    "electronConfiguration": "[Ne] 3s² 3p⁴",
+    "discoveryYear": null,
+    "discoverer": "远古已知",
+    "commonReactions": [
+      "S + O₂ → SO₂",
+      "2SO₂ + O₂ ⇌ 2SO₃",
+      "H₂S + Cl₂ → 2HCl + S"
+    ],
+    "applications": "硫酸工业原料、橡胶硫化、火药与火柴、农药与防腐，以及蛋白质中的二硫键。",
+    "academicProgress": "接触法制造硫酸奠定近代化工基础；硫锂电池正极与生物硫循环研究持续拓展其应用边界。",
+    "group": 16,
+    "period": 3
+  },
+  {
+    "atomicNumber": 17,
+    "symbol": "Cl",
+    "name": {
+      "zh": "氯",
+      "en": "Chlorine"
+    },
+    "atomicMass": 35.45,
+    "category": "halogen",
+    "categoryLabel": "卤素",
+    "color": "#ff9f43",
+    "electronConfiguration": "[Ne] 3s² 3p⁵",
+    "discoveryYear": 1774,
+    "discoverer": "Carl Wilhelm Scheele",
+    "commonReactions": [
+      "H₂ + Cl₂ → 2HCl",
+      "2Na + Cl₂ → 2NaCl",
+      "Cl₂ + H₂O ⇌ HCl + HClO"
+    ],
+    "applications": "自来水消毒、PVC 塑料、漂白剂、有机氯化物合成，以及游泳池卫生处理。",
+    "academicProgress": "氯气的发现与漂白工业推动了早期化工；对持久性有机污染物的认识则重塑了绿色化学议程。",
+    "group": 17,
+    "period": 3
+  },
+  {
+    "atomicNumber": 18,
+    "symbol": "Ar",
+    "name": {
+      "zh": "氩",
+      "en": "Argon"
+    },
+    "atomicMass": 39.948,
+    "category": "noble-gas",
+    "categoryLabel": "稀有气体",
+    "color": "#7aa2f7",
+    "electronConfiguration": "[Ne] 3s² 3p⁶",
+    "discoveryYear": 1894,
+    "discoverer": "Lord Rayleigh & William Ramsay",
+    "commonReactions": [
+      "Ar 化学惰性极强",
+      "可用于形成极少数笼合物"
+    ],
+    "applications": "焊接保护气、白炽灯与节能灯填充气、半导体工艺气氛，以及双层玻璃隔热填充。",
+    "academicProgress": "氩的发现证明空气并非单纯氮氧混合物，直接催生了稀有气体族的建立。",
+    "group": 18,
+    "period": 3
+  },
+  {
+    "atomicNumber": 19,
+    "symbol": "K",
+    "name": {
+      "zh": "钾",
+      "en": "Potassium"
+    },
+    "atomicMass": 39.098,
+    "category": "alkali-metal",
+    "categoryLabel": "碱金属",
+    "color": "#f07178",
+    "electronConfiguration": "[Ar] 4s¹",
+    "discoveryYear": 1807,
+    "discoverer": "Humphry Davy",
+    "commonReactions": [
+      "2K + 2H₂O → 2KOH + H₂",
+      "2K + Cl₂ → 2KCl",
+      "2KNO₃ + S + 3C → K₂S + N₂ + 3CO₂"
+    ],
+    "applications": "钾肥（粮食增产关键）、肥皂与玻璃工业、生理电解质，以及烟火紫焰着色。",
+    "academicProgress": "钾通道蛋白结构解析极大推进了神经电生理理解；⁴⁰K 也是地球年代学的重要放射性时钟。",
+    "group": 1,
+    "period": 4
+  },
+  {
+    "atomicNumber": 20,
+    "symbol": "Ca",
+    "name": {
+      "zh": "钙",
+      "en": "Calcium"
+    },
+    "atomicMass": 40.078,
+    "category": "alkaline-earth",
+    "categoryLabel": "碱土金属",
+    "color": "#f0c674",
+    "electronConfiguration": "[Ar] 4s²",
+    "discoveryYear": 1808,
+    "discoverer": "Humphry Davy",
+    "commonReactions": [
+      "Ca + 2H₂O → Ca(OH)₂ + H₂",
+      "CaCO₃ → CaO + CO₂",
+      "CaO + H₂O → Ca(OH)₂"
+    ],
+    "applications": "骨骼与牙齿的主要矿物组分、水泥与石灰、食品补钙，以及冶金脱硫剂。",
+    "academicProgress": "钙信号转导是细胞生物学核心课题；钙钛矿光伏材料则把这一古老元素带入新能源前沿。",
+    "group": 2,
+    "period": 4
+  },
+  {
+    "atomicNumber": 21,
+    "symbol": "Sc",
+    "name": {
+      "zh": "钪",
+      "en": "Scandium"
+    },
+    "atomicMass": 44.956,
+    "category": "transition-metal",
+    "categoryLabel": "过渡金属",
+    "color": "#5ccfe6",
+    "electronConfiguration": "[Ar] 3d¹ 4s²",
+    "discoveryYear": 1879,
+    "discoverer": "Nilson",
+    "commonReactions": [
+      "4Sc + 3O₂ → 2Sc₂O₃",
+      "2Sc + 6HCl → 2ScCl₃ + 3H₂",
+      "2Sc + 3Cl₂ → 2ScCl₃"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 3,
+    "period": 4
+  },
+  {
+    "atomicNumber": 22,
+    "symbol": "Ti",
+    "name": {
+      "zh": "钛",
+      "en": "Titanium"
+    },
+    "atomicMass": 47.867,
+    "category": "transition-metal",
+    "categoryLabel": "过渡金属",
+    "color": "#5ccfe6",
+    "electronConfiguration": "[Ar] 3d² 4s²",
+    "discoveryYear": 1791,
+    "discoverer": "Gregor",
+    "commonReactions": [
+      "Ti + O₂ → TiO₂",
+      "Ti + 2Cl₂ → TiCl₄",
+      "TiO₂ + 2Cl₂ + 2C → TiCl₄ + 2CO"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 4,
+    "period": 4
+  },
+  {
+    "atomicNumber": 23,
+    "symbol": "V",
+    "name": {
+      "zh": "钒",
+      "en": "Vanadium"
+    },
+    "atomicMass": 50.942,
+    "category": "transition-metal",
+    "categoryLabel": "过渡金属",
+    "color": "#5ccfe6",
+    "electronConfiguration": "[Ar] 3d³ 4s²",
+    "discoveryYear": 1801,
+    "discoverer": "del Río",
+    "commonReactions": [
+      "4V + 5O₂ → 2V₂O₅",
+      "2V + 3Cl₂ → 2VCl₃",
+      "V₂O₅ + 2H₂ → V₂O₃ + 2H₂O"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 5,
+    "period": 4
+  },
+  {
+    "atomicNumber": 24,
+    "symbol": "Cr",
+    "name": {
+      "zh": "铬",
+      "en": "Chromium"
+    },
+    "atomicMass": 51.996,
+    "category": "transition-metal",
+    "categoryLabel": "过渡金属",
+    "color": "#5ccfe6",
+    "electronConfiguration": "[Ar] 3d⁵ 4s¹",
+    "discoveryYear": 1797,
+    "discoverer": "Vauquelin",
+    "commonReactions": [
+      "4Cr + 3O₂ → 2Cr₂O₃",
+      "2Cr + 6HCl → 2CrCl₃ + 3H₂",
+      "K₂Cr₂O₇ + 4H₂SO₄ + 3SO₂ → K₂SO₄ + Cr₂(SO₄)₃ + 4H₂O"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 6,
+    "period": 4
+  },
+  {
+    "atomicNumber": 25,
+    "symbol": "Mn",
+    "name": {
+      "zh": "锰",
+      "en": "Manganese"
+    },
+    "atomicMass": 54.938,
+    "category": "transition-metal",
+    "categoryLabel": "过渡金属",
+    "color": "#5ccfe6",
+    "electronConfiguration": "[Ar] 3d⁵ 4s²",
+    "discoveryYear": 1774,
+    "discoverer": "Gahn",
+    "commonReactions": [
+      "3Mn + 2O₂ → Mn₃O₄",
+      "Mn + 2HCl → MnCl₂ + H₂",
+      "2KMnO₄ + 16HCl → 2KCl + 2MnCl₂ + 5Cl₂ + 8H₂O"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 7,
+    "period": 4
+  },
+  {
+    "atomicNumber": 26,
+    "symbol": "Fe",
+    "name": {
+      "zh": "铁",
+      "en": "Iron"
+    },
+    "atomicMass": 55.845,
+    "category": "transition-metal",
+    "categoryLabel": "过渡金属",
+    "color": "#5ccfe6",
+    "electronConfiguration": "[Ar] 3d⁶ 4s²",
+    "discoveryYear": null,
+    "discoverer": "远古已知",
+    "commonReactions": [
+      "4Fe + 3O₂ → 2Fe₂O₃",
+      "Fe + 2HCl → FeCl₂ + H₂",
+      "Fe₂O₃ + 3CO → 2Fe + 3CO₂"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 8,
+    "period": 4
+  },
+  {
+    "atomicNumber": 27,
+    "symbol": "Co",
+    "name": {
+      "zh": "钴",
+      "en": "Cobalt"
+    },
+    "atomicMass": 58.933,
+    "category": "transition-metal",
+    "categoryLabel": "过渡金属",
+    "color": "#5ccfe6",
+    "electronConfiguration": "[Ar] 3d⁷ 4s²",
+    "discoveryYear": 1735,
+    "discoverer": "Brandt",
+    "commonReactions": [
+      "2Co + O₂ → 2CoO",
+      "Co + 2HCl → CoCl₂ + H₂",
+      "2Co + 3Cl₂ → 2CoCl₃"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 9,
+    "period": 4
+  },
+  {
+    "atomicNumber": 28,
+    "symbol": "Ni",
+    "name": {
+      "zh": "镍",
+      "en": "Nickel"
+    },
+    "atomicMass": 58.693,
+    "category": "transition-metal",
+    "categoryLabel": "过渡金属",
+    "color": "#5ccfe6",
+    "electronConfiguration": "[Ar] 3d⁸ 4s²",
+    "discoveryYear": 1751,
+    "discoverer": "Cronstedt",
+    "commonReactions": [
+      "2Ni + O₂ → 2NiO",
+      "Ni + 2HCl → NiCl₂ + H₂",
+      "Ni + 4CO ⇌ Ni(CO)₄"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 10,
+    "period": 4
+  },
+  {
+    "atomicNumber": 29,
+    "symbol": "Cu",
+    "name": {
+      "zh": "铜",
+      "en": "Copper"
+    },
+    "atomicMass": 63.546,
+    "category": "transition-metal",
+    "categoryLabel": "过渡金属",
+    "color": "#5ccfe6",
+    "electronConfiguration": "[Ar] 3d¹⁰ 4s¹",
+    "discoveryYear": null,
+    "discoverer": "远古已知",
+    "commonReactions": [
+      "2Cu + O₂ → 2CuO",
+      "Cu + 2H₂SO₄(浓) → CuSO₄ + SO₂ + 2H₂O",
+      "Cu + 4HNO₃(浓) → Cu(NO₃)₂ + 2NO₂ + 2H₂O"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 11,
+    "period": 4
+  },
+  {
+    "atomicNumber": 30,
+    "symbol": "Zn",
+    "name": {
+      "zh": "锌",
+      "en": "Zinc"
+    },
+    "atomicMass": 65.38,
+    "category": "transition-metal",
+    "categoryLabel": "过渡金属",
+    "color": "#5ccfe6",
+    "electronConfiguration": "[Ar] 3d¹⁰ 4s²",
+    "discoveryYear": null,
+    "discoverer": "远古已知",
+    "commonReactions": [
+      "2Zn + O₂ → 2ZnO",
+      "Zn + 2HCl → ZnCl₂ + H₂",
+      "Zn + H₂SO₄ → ZnSO₄ + H₂"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 12,
+    "period": 4
+  },
+  {
+    "atomicNumber": 31,
+    "symbol": "Ga",
+    "name": {
+      "zh": "镓",
+      "en": "Gallium"
+    },
+    "atomicMass": 69.723,
+    "category": "post-transition",
+    "categoryLabel": "贫金属",
+    "color": "#7fd4be",
+    "electronConfiguration": "[Ar] 3d¹⁰ 4s² 4p¹",
+    "discoveryYear": 1875,
+    "discoverer": "de Boisbaudran",
+    "commonReactions": [
+      "4Ga + 3O₂ → 2Ga₂O₃",
+      "2Ga + 6HCl → 2GaCl₃ + 3H₂",
+      "2Ga + 3Cl₂ → 2GaCl₃"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 13,
+    "period": 4
+  },
+  {
+    "atomicNumber": 32,
+    "symbol": "Ge",
+    "name": {
+      "zh": "锗",
+      "en": "Germanium"
+    },
+    "atomicMass": 72.63,
+    "category": "metalloid",
+    "categoryLabel": "类金属",
+    "color": "#c5e063",
+    "electronConfiguration": "[Ar] 3d¹⁰ 4s² 4p²",
+    "discoveryYear": 1886,
+    "discoverer": "Winkler",
+    "commonReactions": [
+      "Ge + O₂ → GeO₂",
+      "Ge + 2Cl₂ → GeCl₄",
+      "GeO₂ + 2H₂ → Ge + 2H₂O"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 14,
+    "period": 4
+  },
+  {
+    "atomicNumber": 33,
+    "symbol": "As",
+    "name": {
+      "zh": "砷",
+      "en": "Arsenic"
+    },
+    "atomicMass": 74.922,
+    "category": "metalloid",
+    "categoryLabel": "类金属",
+    "color": "#c5e063",
+    "electronConfiguration": "[Ar] 3d¹⁰ 4s² 4p³",
+    "discoveryYear": null,
+    "discoverer": "远古已知",
+    "commonReactions": [
+      "4As + 3O₂ → 2As₂O₃",
+      "2As + 3Cl₂ → 2AsCl₃",
+      "As₂O₃ + 6Zn + 12HCl → 2AsH₃ + 6ZnCl₂ + 3H₂O"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 15,
+    "period": 4
+  },
+  {
+    "atomicNumber": 34,
+    "symbol": "Se",
+    "name": {
+      "zh": "硒",
+      "en": "Selenium"
+    },
+    "atomicMass": 78.971,
+    "category": "nonmetal",
+    "categoryLabel": "非金属",
+    "color": "#e8a87c",
+    "electronConfiguration": "[Ar] 3d¹⁰ 4s² 4p⁴",
+    "discoveryYear": 1817,
+    "discoverer": "Berzelius",
+    "commonReactions": [
+      "Se + O₂ → SeO₂",
+      "Se + 2Cl₂ → SeCl₄",
+      "H₂SeO₃ + 2SO₂ + H₂O → Se + 2H₂SO₄"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 16,
+    "period": 4
+  },
+  {
+    "atomicNumber": 35,
+    "symbol": "Br",
+    "name": {
+      "zh": "溴",
+      "en": "Bromine"
+    },
+    "atomicMass": 79.904,
+    "category": "halogen",
+    "categoryLabel": "卤素",
+    "color": "#ff9f43",
+    "electronConfiguration": "[Ar] 3d¹⁰ 4s² 4p⁵",
+    "discoveryYear": 1826,
+    "discoverer": "Balard",
+    "commonReactions": [
+      "H₂ + Br₂ → 2HBr",
+      "2Na + Br₂ → 2NaBr",
+      "Cl₂ + 2Br⁻ → Br₂ + 2Cl⁻"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 17,
+    "period": 4
+  },
+  {
+    "atomicNumber": 36,
+    "symbol": "Kr",
+    "name": {
+      "zh": "氪",
+      "en": "Krypton"
+    },
+    "atomicMass": 83.798,
+    "category": "noble-gas",
+    "categoryLabel": "稀有气体",
+    "color": "#7aa2f7",
+    "electronConfiguration": "[Ar] 3d¹⁰ 4s² 4p⁶",
+    "discoveryYear": 1898,
+    "discoverer": "Ramsay & Travers",
+    "commonReactions": [
+      "Kr 化学惰性极强，几乎不参与常规反应",
+      "在特殊条件下可形成 KrF₂"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 18,
+    "period": 4
+  },
+  {
+    "atomicNumber": 37,
+    "symbol": "Rb",
+    "name": {
+      "zh": "铷",
+      "en": "Rubidium"
+    },
+    "atomicMass": 85.468,
+    "category": "alkali-metal",
+    "categoryLabel": "碱金属",
+    "color": "#f07178",
+    "electronConfiguration": "[Kr] 5s¹",
+    "discoveryYear": 1861,
+    "discoverer": "Bunsen & Kirchhoff",
+    "commonReactions": [
+      "2Rb + 2H₂O → 2RbOH + H₂",
+      "2Rb + Cl₂ → 2RbCl",
+      "4Rb + O₂ → 2Rb₂O"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 1,
+    "period": 5
+  },
+  {
+    "atomicNumber": 38,
+    "symbol": "Sr",
+    "name": {
+      "zh": "锶",
+      "en": "Strontium"
+    },
+    "atomicMass": 87.62,
+    "category": "alkaline-earth",
+    "categoryLabel": "碱土金属",
+    "color": "#f0c674",
+    "electronConfiguration": "[Kr] 5s²",
+    "discoveryYear": 1790,
+    "discoverer": "Crawford",
+    "commonReactions": [
+      "2Sr + O₂ → 2SrO",
+      "Sr + 2H₂O → Sr(OH)₂ + H₂",
+      "Sr + Cl₂ → SrCl₂"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 2,
+    "period": 5
+  },
+  {
+    "atomicNumber": 39,
+    "symbol": "Y",
+    "name": {
+      "zh": "钇",
+      "en": "Yttrium"
+    },
+    "atomicMass": 88.906,
+    "category": "transition-metal",
+    "categoryLabel": "过渡金属",
+    "color": "#5ccfe6",
+    "electronConfiguration": "[Kr] 4d¹ 5s²",
+    "discoveryYear": 1794,
+    "discoverer": "Gadolin",
+    "commonReactions": [
+      "4Y + 3O₂ → 2Y₂O₃",
+      "2Y + 6HCl → 2YCl₃ + 3H₂",
+      "2Y + 3Cl₂ → 2YCl₃"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 3,
+    "period": 5
+  },
+  {
+    "atomicNumber": 40,
+    "symbol": "Zr",
+    "name": {
+      "zh": "锆",
+      "en": "Zirconium"
+    },
+    "atomicMass": 91.224,
+    "category": "transition-metal",
+    "categoryLabel": "过渡金属",
+    "color": "#5ccfe6",
+    "electronConfiguration": "[Kr] 4d² 5s²",
+    "discoveryYear": 1789,
+    "discoverer": "Klaproth",
+    "commonReactions": [
+      "Zr + O₂ → ZrO₂",
+      "Zr + 2Cl₂ → ZrCl₄",
+      "Zr + 2H₂O → ZrO₂ + 2H₂ (高温)"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 4,
+    "period": 5
+  },
+  {
+    "atomicNumber": 41,
+    "symbol": "Nb",
+    "name": {
+      "zh": "铌",
+      "en": "Niobium"
+    },
+    "atomicMass": 92.906,
+    "category": "transition-metal",
+    "categoryLabel": "过渡金属",
+    "color": "#5ccfe6",
+    "electronConfiguration": "[Kr] 4d⁴ 5s¹",
+    "discoveryYear": 1801,
+    "discoverer": "Hatchett",
+    "commonReactions": [
+      "4Nb + 5O₂ → 2Nb₂O₅",
+      "2Nb + 5Cl₂ → 2NbCl₅",
+      "Nb₂O₅ + 5C → 2Nb + 5CO (高温)"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 5,
+    "period": 5
+  },
+  {
+    "atomicNumber": 42,
+    "symbol": "Mo",
+    "name": {
+      "zh": "钼",
+      "en": "Molybdenum"
+    },
+    "atomicMass": 95.95,
+    "category": "transition-metal",
+    "categoryLabel": "过渡金属",
+    "color": "#5ccfe6",
+    "electronConfiguration": "[Kr] 4d⁵ 5s¹",
+    "discoveryYear": 1778,
+    "discoverer": "Scheele",
+    "commonReactions": [
+      "2Mo + 3O₂ → 2MoO₃",
+      "Mo + 3Cl₂ → MoCl₆",
+      "MoO₃ + 3H₂ → Mo + 3H₂O"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 6,
+    "period": 5
+  },
+  {
+    "atomicNumber": 43,
+    "symbol": "Tc",
+    "name": {
+      "zh": "锝",
+      "en": "Technetium"
+    },
+    "atomicMass": 98,
+    "category": "transition-metal",
+    "categoryLabel": "过渡金属",
+    "color": "#5ccfe6",
+    "electronConfiguration": "[Kr] 4d⁵ 5s²",
+    "discoveryYear": 1937,
+    "discoverer": "Perrier & Segrè",
+    "commonReactions": [
+      "4Tc + 7O₂ → 2Tc₂O₇",
+      "2Tc + 3Cl₂ → 2TcCl₃",
+      "锝主要为人工放射性元素，常用于核医学示踪"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 7,
+    "period": 5
+  },
+  {
+    "atomicNumber": 44,
+    "symbol": "Ru",
+    "name": {
+      "zh": "钌",
+      "en": "Ruthenium"
+    },
+    "atomicMass": 101.07,
+    "category": "transition-metal",
+    "categoryLabel": "过渡金属",
+    "color": "#5ccfe6",
+    "electronConfiguration": "[Kr] 4d⁷ 5s¹",
+    "discoveryYear": 1844,
+    "discoverer": "Klaus",
+    "commonReactions": [
+      "Ru + 2O₂ → RuO₄ (强氧化条件)",
+      "2Ru + 3Cl₂ → 2RuCl₃",
+      "RuO₄ + 4HCl → RuO₂ + 2Cl₂ + 2H₂O"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 8,
+    "period": 5
+  },
+  {
+    "atomicNumber": 45,
+    "symbol": "Rh",
+    "name": {
+      "zh": "铑",
+      "en": "Rhodium"
+    },
+    "atomicMass": 102.91,
+    "category": "transition-metal",
+    "categoryLabel": "过渡金属",
+    "color": "#5ccfe6",
+    "electronConfiguration": "[Kr] 4d⁸ 5s¹",
+    "discoveryYear": 1803,
+    "discoverer": "Wollaston",
+    "commonReactions": [
+      "4Rh + 3O₂ → 2Rh₂O₃",
+      "2Rh + 3Cl₂ → 2RhCl₃",
+      "Rh 对许多酸碱具有显著惰性，多以配合物形式参与反应"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 9,
+    "period": 5
+  },
+  {
+    "atomicNumber": 46,
+    "symbol": "Pd",
+    "name": {
+      "zh": "钯",
+      "en": "Palladium"
+    },
+    "atomicMass": 106.42,
+    "category": "transition-metal",
+    "categoryLabel": "过渡金属",
+    "color": "#5ccfe6",
+    "electronConfiguration": "[Kr] 4d¹⁰",
+    "discoveryYear": 1803,
+    "discoverer": "Wollaston",
+    "commonReactions": [
+      "2Pd + O₂ → 2PdO",
+      "Pd + Cl₂ → PdCl₂",
+      "PdCl₂ + CO + H₂O → Pd + CO₂ + 2HCl"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 10,
+    "period": 5
+  },
+  {
+    "atomicNumber": 47,
+    "symbol": "Ag",
+    "name": {
+      "zh": "银",
+      "en": "Silver"
+    },
+    "atomicMass": 107.87,
+    "category": "transition-metal",
+    "categoryLabel": "过渡金属",
+    "color": "#5ccfe6",
+    "electronConfiguration": "[Kr] 4d¹⁰ 5s¹",
+    "discoveryYear": null,
+    "discoverer": "远古已知",
+    "commonReactions": [
+      "4Ag + 2H₂S + O₂ → 2Ag₂S + 2H₂O",
+      "2Ag + 2H₂SO₄(浓) → Ag₂SO₄ + SO₂ + 2H₂O",
+      "Ag⁺ + Cl⁻ → AgCl↓"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 11,
+    "period": 5
+  },
+  {
+    "atomicNumber": 48,
+    "symbol": "Cd",
+    "name": {
+      "zh": "镉",
+      "en": "Cadmium"
+    },
+    "atomicMass": 112.41,
+    "category": "transition-metal",
+    "categoryLabel": "过渡金属",
+    "color": "#5ccfe6",
+    "electronConfiguration": "[Kr] 4d¹⁰ 5s²",
+    "discoveryYear": 1817,
+    "discoverer": "Stromeyer",
+    "commonReactions": [
+      "2Cd + O₂ → 2CdO",
+      "Cd + 2HCl → CdCl₂ + H₂",
+      "Cd + Cl₂ → CdCl₂"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 12,
+    "period": 5
+  },
+  {
+    "atomicNumber": 49,
+    "symbol": "In",
+    "name": {
+      "zh": "铟",
+      "en": "Indium"
+    },
+    "atomicMass": 114.82,
+    "category": "post-transition",
+    "categoryLabel": "贫金属",
+    "color": "#7fd4be",
+    "electronConfiguration": "[Kr] 4d¹⁰ 5s² 5p¹",
+    "discoveryYear": 1863,
+    "discoverer": "Reich & Richter",
+    "commonReactions": [
+      "4In + 3O₂ → 2In₂O₃",
+      "2In + 6HCl → 2InCl₃ + 3H₂",
+      "2In + 3Cl₂ → 2InCl₃"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 13,
+    "period": 5
+  },
+  {
+    "atomicNumber": 50,
+    "symbol": "Sn",
+    "name": {
+      "zh": "锡",
+      "en": "Tin"
+    },
+    "atomicMass": 118.71,
+    "category": "post-transition",
+    "categoryLabel": "贫金属",
+    "color": "#7fd4be",
+    "electronConfiguration": "[Kr] 4d¹⁰ 5s² 5p²",
+    "discoveryYear": null,
+    "discoverer": "远古已知",
+    "commonReactions": [
+      "Sn + O₂ → SnO₂",
+      "Sn + 2HCl → SnCl₂ + H₂",
+      "Sn + 2Cl₂ → SnCl₄"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 14,
+    "period": 5
+  },
+  {
+    "atomicNumber": 51,
+    "symbol": "Sb",
+    "name": {
+      "zh": "锑",
+      "en": "Antimony"
+    },
+    "atomicMass": 121.76,
+    "category": "metalloid",
+    "categoryLabel": "类金属",
+    "color": "#c5e063",
+    "electronConfiguration": "[Kr] 4d¹⁰ 5s² 5p³",
+    "discoveryYear": null,
+    "discoverer": "远古已知",
+    "commonReactions": [
+      "4Sb + 3O₂ → 2Sb₂O₃",
+      "2Sb + 3Cl₂ → 2SbCl₃",
+      "Sb₂O₃ + 6HCl → 2SbCl₃ + 3H₂O"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 15,
+    "period": 5
+  },
+  {
+    "atomicNumber": 52,
+    "symbol": "Te",
+    "name": {
+      "zh": "碲",
+      "en": "Tellurium"
+    },
+    "atomicMass": 127.6,
+    "category": "metalloid",
+    "categoryLabel": "类金属",
+    "color": "#c5e063",
+    "electronConfiguration": "[Kr] 4d¹⁰ 5s² 5p⁴",
+    "discoveryYear": 1782,
+    "discoverer": "von Reichenstein",
+    "commonReactions": [
+      "Te + O₂ → TeO₂",
+      "Te + 2Cl₂ → TeCl₄",
+      "TeO₂ + 2H₂ → Te + 2H₂O"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 16,
+    "period": 5
+  },
+  {
+    "atomicNumber": 53,
+    "symbol": "I",
+    "name": {
+      "zh": "碘",
+      "en": "Iodine"
+    },
+    "atomicMass": 126.9,
+    "category": "halogen",
+    "categoryLabel": "卤素",
+    "color": "#ff9f43",
+    "electronConfiguration": "[Kr] 4d¹⁰ 5s² 5p⁵",
+    "discoveryYear": 1811,
+    "discoverer": "Courtois",
+    "commonReactions": [
+      "H₂ + I₂ ⇌ 2HI",
+      "2Na + I₂ → 2NaI",
+      "Cl₂ + 2I⁻ → I₂ + 2Cl⁻"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 17,
+    "period": 5
+  },
+  {
+    "atomicNumber": 54,
+    "symbol": "Xe",
+    "name": {
+      "zh": "氙",
+      "en": "Xenon"
+    },
+    "atomicMass": 131.29,
+    "category": "noble-gas",
+    "categoryLabel": "稀有气体",
+    "color": "#7aa2f7",
+    "electronConfiguration": "[Kr] 4d¹⁰ 5s² 5p⁶",
+    "discoveryYear": 1898,
+    "discoverer": "Ramsay & Travers",
+    "commonReactions": [
+      "Xe + F₂ → XeF₂",
+      "Xe + 2F₂ → XeF₄",
+      "Xe + 3F₂ → XeF₆"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 18,
+    "period": 5
+  },
+  {
+    "atomicNumber": 55,
+    "symbol": "Cs",
+    "name": {
+      "zh": "铯",
+      "en": "Caesium"
+    },
+    "atomicMass": 132.91,
+    "category": "alkali-metal",
+    "categoryLabel": "碱金属",
+    "color": "#f07178",
+    "electronConfiguration": "[Xe] 6s¹",
+    "discoveryYear": 1860,
+    "discoverer": "Bunsen & Kirchhoff",
+    "commonReactions": [
+      "2Cs + 2H₂O → 2CsOH + H₂",
+      "2Cs + Cl₂ → 2CsCl",
+      "4Cs + O₂ → 2Cs₂O"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 1,
+    "period": 6
+  },
+  {
+    "atomicNumber": 56,
+    "symbol": "Ba",
+    "name": {
+      "zh": "钡",
+      "en": "Barium"
+    },
+    "atomicMass": 137.33,
+    "category": "alkaline-earth",
+    "categoryLabel": "碱土金属",
+    "color": "#f0c674",
+    "electronConfiguration": "[Xe] 6s²",
+    "discoveryYear": 1808,
+    "discoverer": "Davy",
+    "commonReactions": [
+      "2Ba + O₂ → 2BaO",
+      "Ba + 2H₂O → Ba(OH)₂ + H₂",
+      "2BaO₂ → 2BaO + O₂ (加热)"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 2,
+    "period": 6
+  },
+  {
+    "atomicNumber": 57,
+    "symbol": "La",
+    "name": {
+      "zh": "镧",
+      "en": "Lanthanum"
+    },
+    "atomicMass": 138.91,
+    "category": "lanthanide",
+    "categoryLabel": "镧系",
+    "color": "#e0af68",
+    "electronConfiguration": "[Xe] 5d¹ 6s²",
+    "discoveryYear": 1839,
+    "discoverer": "Mosander",
+    "commonReactions": [
+      "4La + 3O₂ → 2La₂O₃",
+      "2La + 6HCl → 2LaCl₃ + 3H₂",
+      "2La + 3Cl₂ → 2LaCl₃"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 3,
+    "period": 6
+  },
+  {
+    "atomicNumber": 58,
+    "symbol": "Ce",
+    "name": {
+      "zh": "铈",
+      "en": "Cerium"
+    },
+    "atomicMass": 140.12,
+    "category": "lanthanide",
+    "categoryLabel": "镧系",
+    "color": "#e0af68",
+    "electronConfiguration": "[Xe] 4f¹ 5d¹ 6s²",
+    "discoveryYear": 1803,
+    "discoverer": "Berzelius & Hisinger",
+    "commonReactions": [
+      "Ce + O₂ → CeO₂",
+      "2Ce + 6HCl → 2CeCl₃ + 3H₂",
+      "Ce⁴⁺ + Fe²⁺ → Ce³⁺ + Fe³⁺"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": null,
+    "period": 6
+  },
+  {
+    "atomicNumber": 59,
+    "symbol": "Pr",
+    "name": {
+      "zh": "镨",
+      "en": "Praseodymium"
+    },
+    "atomicMass": 140.91,
+    "category": "lanthanide",
+    "categoryLabel": "镧系",
+    "color": "#e0af68",
+    "electronConfiguration": "[Xe] 4f³ 6s²",
+    "discoveryYear": 1885,
+    "discoverer": "von Welsbach",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": null,
+    "period": 6
+  },
+  {
+    "atomicNumber": 60,
+    "symbol": "Nd",
+    "name": {
+      "zh": "钕",
+      "en": "Neodymium"
+    },
+    "atomicMass": 144.24,
+    "category": "lanthanide",
+    "categoryLabel": "镧系",
+    "color": "#e0af68",
+    "electronConfiguration": "[Xe] 4f⁴ 6s²",
+    "discoveryYear": 1885,
+    "discoverer": "von Welsbach",
+    "commonReactions": [
+      "4Nd + 3O₂ → 2Nd₂O₃",
+      "2Nd + 6HCl → 2NdCl₃ + 3H₂",
+      "2Nd + 3Cl₂ → 2NdCl₃"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": null,
+    "period": 6
+  },
+  {
+    "atomicNumber": 61,
+    "symbol": "Pm",
+    "name": {
+      "zh": "钷",
+      "en": "Promethium"
+    },
+    "atomicMass": 145,
+    "category": "lanthanide",
+    "categoryLabel": "镧系",
+    "color": "#e0af68",
+    "electronConfiguration": "[Xe] 4f⁵ 6s²",
+    "discoveryYear": 1945,
+    "discoverer": "Marinsky et al.",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": null,
+    "period": 6
+  },
+  {
+    "atomicNumber": 62,
+    "symbol": "Sm",
+    "name": {
+      "zh": "钐",
+      "en": "Samarium"
+    },
+    "atomicMass": 150.36,
+    "category": "lanthanide",
+    "categoryLabel": "镧系",
+    "color": "#e0af68",
+    "electronConfiguration": "[Xe] 4f⁶ 6s²",
+    "discoveryYear": 1879,
+    "discoverer": "de Boisbaudran",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": null,
+    "period": 6
+  },
+  {
+    "atomicNumber": 63,
+    "symbol": "Eu",
+    "name": {
+      "zh": "铕",
+      "en": "Europium"
+    },
+    "atomicMass": 151.96,
+    "category": "lanthanide",
+    "categoryLabel": "镧系",
+    "color": "#e0af68",
+    "electronConfiguration": "[Xe] 4f⁷ 6s²",
+    "discoveryYear": 1901,
+    "discoverer": "Demarçay",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": null,
+    "period": 6
+  },
+  {
+    "atomicNumber": 64,
+    "symbol": "Gd",
+    "name": {
+      "zh": "钆",
+      "en": "Gadolinium"
+    },
+    "atomicMass": 157.25,
+    "category": "lanthanide",
+    "categoryLabel": "镧系",
+    "color": "#e0af68",
+    "electronConfiguration": "[Xe] 4f⁷ 5d¹ 6s²",
+    "discoveryYear": 1880,
+    "discoverer": "de Marignac",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": null,
+    "period": 6
+  },
+  {
+    "atomicNumber": 65,
+    "symbol": "Tb",
+    "name": {
+      "zh": "铽",
+      "en": "Terbium"
+    },
+    "atomicMass": 158.93,
+    "category": "lanthanide",
+    "categoryLabel": "镧系",
+    "color": "#e0af68",
+    "electronConfiguration": "[Xe] 4f⁹ 6s²",
+    "discoveryYear": 1843,
+    "discoverer": "Mosander",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": null,
+    "period": 6
+  },
+  {
+    "atomicNumber": 66,
+    "symbol": "Dy",
+    "name": {
+      "zh": "镝",
+      "en": "Dysprosium"
+    },
+    "atomicMass": 162.5,
+    "category": "lanthanide",
+    "categoryLabel": "镧系",
+    "color": "#e0af68",
+    "electronConfiguration": "[Xe] 4f¹⁰ 6s²",
+    "discoveryYear": 1886,
+    "discoverer": "de Boisbaudran",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": null,
+    "period": 6
+  },
+  {
+    "atomicNumber": 67,
+    "symbol": "Ho",
+    "name": {
+      "zh": "钬",
+      "en": "Holmium"
+    },
+    "atomicMass": 164.93,
+    "category": "lanthanide",
+    "categoryLabel": "镧系",
+    "color": "#e0af68",
+    "electronConfiguration": "[Xe] 4f¹¹ 6s²",
+    "discoveryYear": 1878,
+    "discoverer": "Cleve",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": null,
+    "period": 6
+  },
+  {
+    "atomicNumber": 68,
+    "symbol": "Er",
+    "name": {
+      "zh": "铒",
+      "en": "Erbium"
+    },
+    "atomicMass": 167.26,
+    "category": "lanthanide",
+    "categoryLabel": "镧系",
+    "color": "#e0af68",
+    "electronConfiguration": "[Xe] 4f¹² 6s²",
+    "discoveryYear": 1843,
+    "discoverer": "Mosander",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": null,
+    "period": 6
+  },
+  {
+    "atomicNumber": 69,
+    "symbol": "Tm",
+    "name": {
+      "zh": "铥",
+      "en": "Thulium"
+    },
+    "atomicMass": 168.93,
+    "category": "lanthanide",
+    "categoryLabel": "镧系",
+    "color": "#e0af68",
+    "electronConfiguration": "[Xe] 4f¹³ 6s²",
+    "discoveryYear": 1879,
+    "discoverer": "Cleve",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": null,
+    "period": 6
+  },
+  {
+    "atomicNumber": 70,
+    "symbol": "Yb",
+    "name": {
+      "zh": "镱",
+      "en": "Ytterbium"
+    },
+    "atomicMass": 173.05,
+    "category": "lanthanide",
+    "categoryLabel": "镧系",
+    "color": "#e0af68",
+    "electronConfiguration": "[Xe] 4f¹⁴ 6s²",
+    "discoveryYear": 1878,
+    "discoverer": "de Marignac",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": null,
+    "period": 6
+  },
+  {
+    "atomicNumber": 71,
+    "symbol": "Lu",
+    "name": {
+      "zh": "镥",
+      "en": "Lutetium"
+    },
+    "atomicMass": 174.97,
+    "category": "lanthanide",
+    "categoryLabel": "镧系",
+    "color": "#e0af68",
+    "electronConfiguration": "[Xe] 4f¹⁴ 5d¹ 6s²",
+    "discoveryYear": 1907,
+    "discoverer": "Urbain",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 3,
+    "period": 6
+  },
+  {
+    "atomicNumber": 72,
+    "symbol": "Hf",
+    "name": {
+      "zh": "铪",
+      "en": "Hafnium"
+    },
+    "atomicMass": 178.49,
+    "category": "transition-metal",
+    "categoryLabel": "过渡金属",
+    "color": "#5ccfe6",
+    "electronConfiguration": "[Xe] 4f¹⁴ 5d² 6s²",
+    "discoveryYear": 1923,
+    "discoverer": "Coster & Hevesy",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 4,
+    "period": 6
+  },
+  {
+    "atomicNumber": 73,
+    "symbol": "Ta",
+    "name": {
+      "zh": "钽",
+      "en": "Tantalum"
+    },
+    "atomicMass": 180.95,
+    "category": "transition-metal",
+    "categoryLabel": "过渡金属",
+    "color": "#5ccfe6",
+    "electronConfiguration": "[Xe] 4f¹⁴ 5d³ 6s²",
+    "discoveryYear": 1802,
+    "discoverer": "Ekeberg",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 5,
+    "period": 6
+  },
+  {
+    "atomicNumber": 74,
+    "symbol": "W",
+    "name": {
+      "zh": "钨",
+      "en": "Tungsten"
+    },
+    "atomicMass": 183.84,
+    "category": "transition-metal",
+    "categoryLabel": "过渡金属",
+    "color": "#5ccfe6",
+    "electronConfiguration": "[Xe] 4f¹⁴ 5d⁴ 6s²",
+    "discoveryYear": 1783,
+    "discoverer": "Elhuyar brothers",
+    "commonReactions": [
+      "2W + 3O₂ → 2WO₃",
+      "W + 3Cl₂ → WCl₆",
+      "WO₃ + 3H₂ → W + 3H₂O"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 6,
+    "period": 6
+  },
+  {
+    "atomicNumber": 75,
+    "symbol": "Re",
+    "name": {
+      "zh": "铼",
+      "en": "Rhenium"
+    },
+    "atomicMass": 186.21,
+    "category": "transition-metal",
+    "categoryLabel": "过渡金属",
+    "color": "#5ccfe6",
+    "electronConfiguration": "[Xe] 4f¹⁴ 5d⁵ 6s²",
+    "discoveryYear": 1925,
+    "discoverer": "Noddack et al.",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 7,
+    "period": 6
+  },
+  {
+    "atomicNumber": 76,
+    "symbol": "Os",
+    "name": {
+      "zh": "锇",
+      "en": "Osmium"
+    },
+    "atomicMass": 190.23,
+    "category": "transition-metal",
+    "categoryLabel": "过渡金属",
+    "color": "#5ccfe6",
+    "electronConfiguration": "[Xe] 4f¹⁴ 5d⁶ 6s²",
+    "discoveryYear": 1803,
+    "discoverer": "Tennant",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 8,
+    "period": 6
+  },
+  {
+    "atomicNumber": 77,
+    "symbol": "Ir",
+    "name": {
+      "zh": "铱",
+      "en": "Iridium"
+    },
+    "atomicMass": 192.22,
+    "category": "transition-metal",
+    "categoryLabel": "过渡金属",
+    "color": "#5ccfe6",
+    "electronConfiguration": "[Xe] 4f¹⁴ 5d⁷ 6s²",
+    "discoveryYear": 1803,
+    "discoverer": "Tennant",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 9,
+    "period": 6
+  },
+  {
+    "atomicNumber": 78,
+    "symbol": "Pt",
+    "name": {
+      "zh": "铂",
+      "en": "Platinum"
+    },
+    "atomicMass": 195.08,
+    "category": "transition-metal",
+    "categoryLabel": "过渡金属",
+    "color": "#5ccfe6",
+    "electronConfiguration": "[Xe] 4f¹⁴ 5d⁹ 6s¹",
+    "discoveryYear": null,
+    "discoverer": "远古已知",
+    "commonReactions": [
+      "Pt + 2F₂ → PtF₄",
+      "3Pt + 4HNO₃ + 18HCl → 3H₂[PtCl₆] + 4NO + 8H₂O",
+      "Pt 对多数酸碱高度惰性，常作催化与电极材料"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 10,
+    "period": 6
+  },
+  {
+    "atomicNumber": 79,
+    "symbol": "Au",
+    "name": {
+      "zh": "金",
+      "en": "Gold"
+    },
+    "atomicMass": 196.97,
+    "category": "transition-metal",
+    "categoryLabel": "过渡金属",
+    "color": "#5ccfe6",
+    "electronConfiguration": "[Xe] 4f¹⁴ 5d¹⁰ 6s¹",
+    "discoveryYear": null,
+    "discoverer": "远古已知",
+    "commonReactions": [
+      "2Au + 3Cl₂ → 2AuCl₃",
+      "Au + HNO₃ + 4HCl → HAuCl₄ + NO + 2H₂O",
+      "2Au + 3F₂ → 2AuF₃"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 11,
+    "period": 6
+  },
+  {
+    "atomicNumber": 80,
+    "symbol": "Hg",
+    "name": {
+      "zh": "汞",
+      "en": "Mercury"
+    },
+    "atomicMass": 200.59,
+    "category": "transition-metal",
+    "categoryLabel": "过渡金属",
+    "color": "#5ccfe6",
+    "electronConfiguration": "[Xe] 4f¹⁴ 5d¹⁰ 6s²",
+    "discoveryYear": null,
+    "discoverer": "远古已知",
+    "commonReactions": [
+      "2Hg + O₂ → 2HgO",
+      "Hg + Cl₂ → HgCl₂",
+      "2HgO → 2Hg + O₂ (加热)"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 12,
+    "period": 6
+  },
+  {
+    "atomicNumber": 81,
+    "symbol": "Tl",
+    "name": {
+      "zh": "铊",
+      "en": "Thallium"
+    },
+    "atomicMass": 204.38,
+    "category": "post-transition",
+    "categoryLabel": "贫金属",
+    "color": "#7fd4be",
+    "electronConfiguration": "[Xe] 4f¹⁴ 5d¹⁰ 6s² 6p¹",
+    "discoveryYear": 1861,
+    "discoverer": "Crookes",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 13,
+    "period": 6
+  },
+  {
+    "atomicNumber": 82,
+    "symbol": "Pb",
+    "name": {
+      "zh": "铅",
+      "en": "Lead"
+    },
+    "atomicMass": 207.2,
+    "category": "post-transition",
+    "categoryLabel": "贫金属",
+    "color": "#7fd4be",
+    "electronConfiguration": "[Xe] 4f¹⁴ 5d¹⁰ 6s² 6p²",
+    "discoveryYear": null,
+    "discoverer": "远古已知",
+    "commonReactions": [
+      "2Pb + O₂ → 2PbO",
+      "Pb + 2HCl → PbCl₂ + H₂",
+      "PbO₂ + 4HCl → PbCl₂ + Cl₂ + 2H₂O"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 14,
+    "period": 6
+  },
+  {
+    "atomicNumber": 83,
+    "symbol": "Bi",
+    "name": {
+      "zh": "铋",
+      "en": "Bismuth"
+    },
+    "atomicMass": 208.98,
+    "category": "post-transition",
+    "categoryLabel": "贫金属",
+    "color": "#7fd4be",
+    "electronConfiguration": "[Xe] 4f¹⁴ 5d¹⁰ 6s² 6p³",
+    "discoveryYear": null,
+    "discoverer": "远古已知",
+    "commonReactions": [
+      "4Bi + 3O₂ → 2Bi₂O₃",
+      "2Bi + 3Cl₂ → 2BiCl₃",
+      "Bi₂O₃ + 6HCl → 2BiCl₃ + 3H₂O"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 15,
+    "period": 6
+  },
+  {
+    "atomicNumber": 84,
+    "symbol": "Po",
+    "name": {
+      "zh": "钋",
+      "en": "Polonium"
+    },
+    "atomicMass": 209,
+    "category": "post-transition",
+    "categoryLabel": "贫金属",
+    "color": "#7fd4be",
+    "electronConfiguration": "[Xe] 4f¹⁴ 5d¹⁰ 6s² 6p⁴",
+    "discoveryYear": 1898,
+    "discoverer": "Marie & Pierre Curie",
+    "commonReactions": [
+      "Po + O₂ → PoO₂",
+      "Po + Cl₂ → PoCl₂",
+      "钋具强放射性，化学研究多在微量/示踪条件下进行"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 16,
+    "period": 6
+  },
+  {
+    "atomicNumber": 85,
+    "symbol": "At",
+    "name": {
+      "zh": "砹",
+      "en": "Astatine"
+    },
+    "atomicMass": 210,
+    "category": "halogen",
+    "categoryLabel": "卤素",
+    "color": "#ff9f43",
+    "electronConfiguration": "[Xe] 4f¹⁴ 5d¹⁰ 6s² 6p⁵",
+    "discoveryYear": 1940,
+    "discoverer": "Corson et al.",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 17,
+    "period": 6
+  },
+  {
+    "atomicNumber": 86,
+    "symbol": "Rn",
+    "name": {
+      "zh": "氡",
+      "en": "Radon"
+    },
+    "atomicMass": 222,
+    "category": "noble-gas",
+    "categoryLabel": "稀有气体",
+    "color": "#7aa2f7",
+    "electronConfiguration": "[Xe] 4f¹⁴ 5d¹⁰ 6s² 6p⁶",
+    "discoveryYear": 1900,
+    "discoverer": "Dorn",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 18,
+    "period": 6
+  },
+  {
+    "atomicNumber": 87,
+    "symbol": "Fr",
+    "name": {
+      "zh": "钫",
+      "en": "Francium"
+    },
+    "atomicMass": 223,
+    "category": "alkali-metal",
+    "categoryLabel": "碱金属",
+    "color": "#f07178",
+    "electronConfiguration": "[Rn] 7s¹",
+    "discoveryYear": 1939,
+    "discoverer": "Perey",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 1,
+    "period": 7
+  },
+  {
+    "atomicNumber": 88,
+    "symbol": "Ra",
+    "name": {
+      "zh": "镭",
+      "en": "Radium"
+    },
+    "atomicMass": 226,
+    "category": "alkaline-earth",
+    "categoryLabel": "碱土金属",
+    "color": "#f0c674",
+    "electronConfiguration": "[Rn] 7s²",
+    "discoveryYear": 1898,
+    "discoverer": "Marie & Pierre Curie",
+    "commonReactions": [
+      "Ra + 2H₂O → Ra(OH)₂ + H₂",
+      "Ra + Cl₂ → RaCl₂",
+      "Ra 与钡化学性质相近，化合物多易溶于水"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 2,
+    "period": 7
+  },
+  {
+    "atomicNumber": 89,
+    "symbol": "Ac",
+    "name": {
+      "zh": "锕",
+      "en": "Actinium"
+    },
+    "atomicMass": 227,
+    "category": "actinide",
+    "categoryLabel": "锕系",
+    "color": "#f7768e",
+    "electronConfiguration": "[Rn] 6d¹ 7s²",
+    "discoveryYear": 1899,
+    "discoverer": "Debierne",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 3,
+    "period": 7
+  },
+  {
+    "atomicNumber": 90,
+    "symbol": "Th",
+    "name": {
+      "zh": "钍",
+      "en": "Thorium"
+    },
+    "atomicMass": 232.04,
+    "category": "actinide",
+    "categoryLabel": "锕系",
+    "color": "#f7768e",
+    "electronConfiguration": "[Rn] 6d² 7s²",
+    "discoveryYear": 1829,
+    "discoverer": "Berzelius",
+    "commonReactions": [
+      "Th + O₂ → ThO₂",
+      "Th + 2Cl₂ → ThCl₄",
+      "ThO₂ + 2Cl₂ + 2C → ThCl₄ + 2CO"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": null,
+    "period": 7
+  },
+  {
+    "atomicNumber": 91,
+    "symbol": "Pa",
+    "name": {
+      "zh": "镤",
+      "en": "Protactinium"
+    },
+    "atomicMass": 231.04,
+    "category": "actinide",
+    "categoryLabel": "锕系",
+    "color": "#f7768e",
+    "electronConfiguration": "[Rn] 5f² 6d¹ 7s²",
+    "discoveryYear": 1913,
+    "discoverer": "Fajans & Göhring",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": null,
+    "period": 7
+  },
+  {
+    "atomicNumber": 92,
+    "symbol": "U",
+    "name": {
+      "zh": "铀",
+      "en": "Uranium"
+    },
+    "atomicMass": 238.03,
+    "category": "actinide",
+    "categoryLabel": "锕系",
+    "color": "#f7768e",
+    "electronConfiguration": "[Rn] 5f³ 6d¹ 7s²",
+    "discoveryYear": 1789,
+    "discoverer": "Klaproth",
+    "commonReactions": [
+      "U + O₂ → UO₂",
+      "U + 3F₂ → UF₆",
+      "UO₂ + 4HF → UF₄ + 2H₂O"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": null,
+    "period": 7
+  },
+  {
+    "atomicNumber": 93,
+    "symbol": "Np",
+    "name": {
+      "zh": "镎",
+      "en": "Neptunium"
+    },
+    "atomicMass": 237,
+    "category": "actinide",
+    "categoryLabel": "锕系",
+    "color": "#f7768e",
+    "electronConfiguration": "[Rn] 5f⁴ 6d¹ 7s²",
+    "discoveryYear": 1940,
+    "discoverer": "McMillan & Abelson",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": null,
+    "period": 7
+  },
+  {
+    "atomicNumber": 94,
+    "symbol": "Pu",
+    "name": {
+      "zh": "钚",
+      "en": "Plutonium"
+    },
+    "atomicMass": 244,
+    "category": "actinide",
+    "categoryLabel": "锕系",
+    "color": "#f7768e",
+    "electronConfiguration": "[Rn] 5f⁶ 7s²",
+    "discoveryYear": 1940,
+    "discoverer": "Seaborg et al.",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": null,
+    "period": 7
+  },
+  {
+    "atomicNumber": 95,
+    "symbol": "Am",
+    "name": {
+      "zh": "镅",
+      "en": "Americium"
+    },
+    "atomicMass": 243,
+    "category": "actinide",
+    "categoryLabel": "锕系",
+    "color": "#f7768e",
+    "electronConfiguration": "[Rn] 5f⁷ 7s²",
+    "discoveryYear": 1944,
+    "discoverer": "Seaborg et al.",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": null,
+    "period": 7
+  },
+  {
+    "atomicNumber": 96,
+    "symbol": "Cm",
+    "name": {
+      "zh": "锔",
+      "en": "Curium"
+    },
+    "atomicMass": 247,
+    "category": "actinide",
+    "categoryLabel": "锕系",
+    "color": "#f7768e",
+    "electronConfiguration": "[Rn] 5f⁷ 6d¹ 7s²",
+    "discoveryYear": 1944,
+    "discoverer": "Seaborg et al.",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": null,
+    "period": 7
+  },
+  {
+    "atomicNumber": 97,
+    "symbol": "Bk",
+    "name": {
+      "zh": "锫",
+      "en": "Berkelium"
+    },
+    "atomicMass": 247,
+    "category": "actinide",
+    "categoryLabel": "锕系",
+    "color": "#f7768e",
+    "electronConfiguration": "[Rn] 5f⁹ 7s²",
+    "discoveryYear": 1949,
+    "discoverer": "Thompson et al.",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": null,
+    "period": 7
+  },
+  {
+    "atomicNumber": 98,
+    "symbol": "Cf",
+    "name": {
+      "zh": "锎",
+      "en": "Californium"
+    },
+    "atomicMass": 251,
+    "category": "actinide",
+    "categoryLabel": "锕系",
+    "color": "#f7768e",
+    "electronConfiguration": "[Rn] 5f¹⁰ 7s²",
+    "discoveryYear": 1950,
+    "discoverer": "Thompson et al.",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": null,
+    "period": 7
+  },
+  {
+    "atomicNumber": 99,
+    "symbol": "Es",
+    "name": {
+      "zh": "锿",
+      "en": "Einsteinium"
+    },
+    "atomicMass": 252,
+    "category": "actinide",
+    "categoryLabel": "锕系",
+    "color": "#f7768e",
+    "electronConfiguration": "[Rn] 5f¹¹ 7s²",
+    "discoveryYear": 1952,
+    "discoverer": "Ghiorso et al.",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": null,
+    "period": 7
+  },
+  {
+    "atomicNumber": 100,
+    "symbol": "Fm",
+    "name": {
+      "zh": "镄",
+      "en": "Fermium"
+    },
+    "atomicMass": 257,
+    "category": "actinide",
+    "categoryLabel": "锕系",
+    "color": "#f7768e",
+    "electronConfiguration": "[Rn] 5f¹² 7s²",
+    "discoveryYear": 1953,
+    "discoverer": "Ghiorso et al.",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": null,
+    "period": 7
+  },
+  {
+    "atomicNumber": 101,
+    "symbol": "Md",
+    "name": {
+      "zh": "钔",
+      "en": "Mendelevium"
+    },
+    "atomicMass": 258,
+    "category": "actinide",
+    "categoryLabel": "锕系",
+    "color": "#f7768e",
+    "electronConfiguration": "[Rn] 5f¹³ 7s²",
+    "discoveryYear": 1955,
+    "discoverer": "Ghiorso et al.",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": null,
+    "period": 7
+  },
+  {
+    "atomicNumber": 102,
+    "symbol": "No",
+    "name": {
+      "zh": "锘",
+      "en": "Nobelium"
+    },
+    "atomicMass": 259,
+    "category": "actinide",
+    "categoryLabel": "锕系",
+    "color": "#f7768e",
+    "electronConfiguration": "[Rn] 5f¹⁴ 7s²",
+    "discoveryYear": 1966,
+    "discoverer": "Ghiorso et al.",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": null,
+    "period": 7
+  },
+  {
+    "atomicNumber": 103,
+    "symbol": "Lr",
+    "name": {
+      "zh": "铹",
+      "en": "Lawrencium"
+    },
+    "atomicMass": 266,
+    "category": "actinide",
+    "categoryLabel": "锕系",
+    "color": "#f7768e",
+    "electronConfiguration": "[Rn] 5f¹⁴ 7s² 7p¹",
+    "discoveryYear": 1961,
+    "discoverer": "Ghiorso et al.",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 3,
+    "period": 7
+  },
+  {
+    "atomicNumber": 104,
+    "symbol": "Rf",
+    "name": {
+      "zh": "卢",
+      "en": "Rutherfordium"
+    },
+    "atomicMass": 267,
+    "category": "transition-metal",
+    "categoryLabel": "过渡金属",
+    "color": "#5ccfe6",
+    "electronConfiguration": "[Rn] 5f¹⁴ 6d² 7s²",
+    "discoveryYear": 1969,
+    "discoverer": "Ghiorso et al. / Dubna",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 4,
+    "period": 7
+  },
+  {
+    "atomicNumber": 105,
+    "symbol": "Db",
+    "name": {
+      "zh": "杜",
+      "en": "Dubnium"
+    },
+    "atomicMass": 268,
+    "category": "transition-metal",
+    "categoryLabel": "过渡金属",
+    "color": "#5ccfe6",
+    "electronConfiguration": "[Rn] 5f¹⁴ 6d³ 7s²",
+    "discoveryYear": 1970,
+    "discoverer": "Ghiorso et al. / Dubna",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 5,
+    "period": 7
+  },
+  {
+    "atomicNumber": 106,
+    "symbol": "Sg",
+    "name": {
+      "zh": "喜",
+      "en": "Seaborgium"
+    },
+    "atomicMass": 269,
+    "category": "transition-metal",
+    "categoryLabel": "过渡金属",
+    "color": "#5ccfe6",
+    "electronConfiguration": "[Rn] 5f¹⁴ 6d⁴ 7s²",
+    "discoveryYear": 1974,
+    "discoverer": "Ghiorso et al.",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 6,
+    "period": 7
+  },
+  {
+    "atomicNumber": 107,
+    "symbol": "Bh",
+    "name": {
+      "zh": "波",
+      "en": "Bohrium"
+    },
+    "atomicMass": 270,
+    "category": "transition-metal",
+    "categoryLabel": "过渡金属",
+    "color": "#5ccfe6",
+    "electronConfiguration": "[Rn] 5f¹⁴ 6d⁵ 7s²",
+    "discoveryYear": 1981,
+    "discoverer": "Armbruster et al.",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 7,
+    "period": 7
+  },
+  {
+    "atomicNumber": 108,
+    "symbol": "Hs",
+    "name": {
+      "zh": "黑",
+      "en": "Hassium"
+    },
+    "atomicMass": 269,
+    "category": "transition-metal",
+    "categoryLabel": "过渡金属",
+    "color": "#5ccfe6",
+    "electronConfiguration": "[Rn] 5f¹⁴ 6d⁶ 7s²",
+    "discoveryYear": 1984,
+    "discoverer": "Armbruster et al.",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 8,
+    "period": 7
+  },
+  {
+    "atomicNumber": 109,
+    "symbol": "Mt",
+    "name": {
+      "zh": "麦",
+      "en": "Meitnerium"
+    },
+    "atomicMass": 278,
+    "category": "unknown",
+    "categoryLabel": "未知",
+    "color": "#565f89",
+    "electronConfiguration": "[Rn] 5f¹⁴ 6d⁷ 7s²",
+    "discoveryYear": 1982,
+    "discoverer": "Armbruster et al.",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 9,
+    "period": 7
+  },
+  {
+    "atomicNumber": 110,
+    "symbol": "Ds",
+    "name": {
+      "zh": "鐽",
+      "en": "Darmstadtium"
+    },
+    "atomicMass": 281,
+    "category": "unknown",
+    "categoryLabel": "未知",
+    "color": "#565f89",
+    "electronConfiguration": "[Rn] 5f¹⁴ 6d⁸ 7s²",
+    "discoveryYear": 1994,
+    "discoverer": "Hofmann et al.",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 10,
+    "period": 7
+  },
+  {
+    "atomicNumber": 111,
+    "symbol": "Rg",
+    "name": {
+      "zh": "錀",
+      "en": "Roentgenium"
+    },
+    "atomicMass": 282,
+    "category": "unknown",
+    "categoryLabel": "未知",
+    "color": "#565f89",
+    "electronConfiguration": "[Rn] 5f¹⁴ 6d⁹ 7s²",
+    "discoveryYear": 1994,
+    "discoverer": "Hofmann et al.",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 11,
+    "period": 7
+  },
+  {
+    "atomicNumber": 112,
+    "symbol": "Cn",
+    "name": {
+      "zh": "鎶",
+      "en": "Copernicium"
+    },
+    "atomicMass": 285,
+    "category": "transition-metal",
+    "categoryLabel": "过渡金属",
+    "color": "#5ccfe6",
+    "electronConfiguration": "[Rn] 5f¹⁴ 6d¹⁰ 7s²",
+    "discoveryYear": 1996,
+    "discoverer": "Hofmann et al.",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 12,
+    "period": 7
+  },
+  {
+    "atomicNumber": 113,
+    "symbol": "Nh",
+    "name": {
+      "zh": "鉨",
+      "en": "Nihonium"
+    },
+    "atomicMass": 286,
+    "category": "unknown",
+    "categoryLabel": "未知",
+    "color": "#565f89",
+    "electronConfiguration": "[Rn] 5f¹⁴ 6d¹⁰ 7s² 7p¹",
+    "discoveryYear": 2004,
+    "discoverer": "Riken / Dubna",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 13,
+    "period": 7
+  },
+  {
+    "atomicNumber": 114,
+    "symbol": "Fl",
+    "name": {
+      "zh": "鈇",
+      "en": "Flerovium"
+    },
+    "atomicMass": 289,
+    "category": "post-transition",
+    "categoryLabel": "贫金属",
+    "color": "#7fd4be",
+    "electronConfiguration": "[Rn] 5f¹⁴ 6d¹⁰ 7s² 7p²",
+    "discoveryYear": 1999,
+    "discoverer": "Dubna",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 14,
+    "period": 7
+  },
+  {
+    "atomicNumber": 115,
+    "symbol": "Mc",
+    "name": {
+      "zh": "镆",
+      "en": "Moscovium"
+    },
+    "atomicMass": 290,
+    "category": "unknown",
+    "categoryLabel": "未知",
+    "color": "#565f89",
+    "electronConfiguration": "[Rn] 5f¹⁴ 6d¹⁰ 7s² 7p³",
+    "discoveryYear": 2003,
+    "discoverer": "Dubna",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 15,
+    "period": 7
+  },
+  {
+    "atomicNumber": 116,
+    "symbol": "Lv",
+    "name": {
+      "zh": "鉝",
+      "en": "Livermorium"
+    },
+    "atomicMass": 293,
+    "category": "unknown",
+    "categoryLabel": "未知",
+    "color": "#565f89",
+    "electronConfiguration": "[Rn] 5f¹⁴ 6d¹⁰ 7s² 7p⁴",
+    "discoveryYear": 2000,
+    "discoverer": "Dubna",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 16,
+    "period": 7
+  },
+  {
+    "atomicNumber": 117,
+    "symbol": "Ts",
+    "name": {
+      "zh": "鿬",
+      "en": "Tennessine"
+    },
+    "atomicMass": 294,
+    "category": "unknown",
+    "categoryLabel": "未知",
+    "color": "#565f89",
+    "electronConfiguration": "[Rn] 5f¹⁴ 6d¹⁰ 7s² 7p⁵",
+    "discoveryYear": 2010,
+    "discoverer": "Dubna–LLNL–ORNL",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 17,
+    "period": 7
+  },
+  {
+    "atomicNumber": 118,
+    "symbol": "Og",
+    "name": {
+      "zh": "鿫",
+      "en": "Oganesson"
+    },
+    "atomicMass": 294,
+    "category": "unknown",
+    "categoryLabel": "未知",
+    "color": "#565f89",
+    "electronConfiguration": "[Rn] 5f¹⁴ 6d¹⁰ 7s² 7p⁶",
+    "discoveryYear": 2006,
+    "discoverer": "Dubna–LLNL",
+    "commonReactions": [
+      "详细反应式待补充（Demo 完整数据目前覆盖前 20 号元素）"
+    ],
+    "applications": "该元素在工业、科研或日常生活中均有独特用途。点击前 20 号元素可查看更丰富的图文说明。",
+    "academicProgress": "超重元素与稀土化学仍是核化学与材料化学的活跃研究领域。",
+    "group": 18,
+    "period": 7
+  }
+]

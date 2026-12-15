@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>沉浸式化学元素周期表</title>
+    <meta name="description" content="高颜值、可交互的化学元素周期表 — 面向化学爱好者" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Outfit:wght@600;700&family=Sora:wght@600;700&family=Space+Grotesk:wght@600;700&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <div class="sky" aria-hidden="true">
+      <div class="sky__lab-glow"></div>
+      <div class="sky__grid"></div>
+      <div class="sky__vignette"></div>
+    </div>
+
+    <!-- Fixed page-left lightning — does not scroll with the table -->
+    <div id="page-lightning" class="page-lightning" aria-label="闪电特效"></div>
+
+    <main class="app">
+      <header class="hero">
+        <div>
+          <p class="hero__eyebrow">Periodic · Atlas</p>
+          <h1 class="hero__title">化学元素周期表</h1>
+          <p class="hero__desc">
+            沉浸式浏览全部 <strong id="element-count">118</strong> 种元素。悬浮预览，点击展开发现历程、反应式与应用故事。
+            常见元素已补充反应式；其余可持续扩充。
+          </p>
+          <div id="font-switcher"></div>
+        </div>
+        <div id="legend" class="legend" aria-label="元素分类图例"></div>
+      </header>
+
+      <div class="table-scroll">
+        <div class="table-stage">
+          <!-- Configurable chemistry lab previews (center gap: cols 3–12, rows 1–3) -->
+          <div id="lab-previews" class="lab-previews" aria-label="化学实验预览"></div>
+          <div id="periodic-table"></div>
+        </div>
+      </div>
+
+      <p class="footer-note">玻璃拟态卡片 · 分类辉光 · 3D 轻倾斜 · Esc 关闭详情</p>
+    </main>
+
+    <div id="modal-root" class="modal-root" hidden>
+      <div class="modal-backdrop" aria-hidden="true"></div>
+      <div
+        class="modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modal-title"
+        data-theme="flame-core"
+      >
+        <div class="modal__shell">
+          <div class="modal__texture" aria-hidden="true"></div>
+          <div class="modal__glow" aria-hidden="true"></div>
+          <div class="modal__embers" aria-hidden="true"></div>
+          <div class="modal__content">
+            <div class="modal__header">
+              <div class="modal__symbol" data-symbol>H</div>
+              <div class="modal__titles">
+                <h2 id="modal-title"><span data-name-zh>氢</span></h2>
+                <p data-name-en>Hydrogen</p>
+                <span class="modal__chip" data-category>非金属</span>
+                <dl class="modal__facts">
+                  <div class="modal__fact">
+                    <dt>原子序数</dt>
+                    <dd data-atomic-number>—</dd>
+                  </div>
+                  <div class="modal__fact">
+                    <dt>相对原子质量</dt>
+                    <dd data-atomic-mass>—</dd>
+                  </div>
+                  <div class="modal__fact">
+                    <dt>电子排布</dt>
+                    <dd data-electron>—</dd>
+                  </div>
+                  <div class="modal__fact">
+                    <dt>族 / 周期</dt>
+                    <dd data-group-period>—</dd>
+                  </div>
+                </dl>
+              </div>
+              <button class="modal__close-x" type="button" data-close aria-label="关闭">×</button>
+            </div>
+
+            <div class="modal__tabs" role="tablist" aria-label="详情分类">
+              <div class="modal__tab-indicator" aria-hidden="true"></div>
+              <button class="modal__tab is-active" type="button" role="tab" data-tab="discovery" aria-selected="true">
+                <span class="modal__tab-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                </span>
+                <span class="modal__tab-label">发现历程</span>
+              </button>
+              <button class="modal__tab" type="button" role="tab" data-tab="reactions" aria-selected="false">
+                <span class="modal__tab-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6"/><path d="M10 3v6l-5.5 9.2A2 2 0 0 0 6.2 21h11.6a2 2 0 0 0 1.7-2.8L14 9V3"/><path d="M8.5 14h7"/></svg>
+                </span>
+                <span class="modal__tab-label">常见反应</span>
+              </button>
+              <button class="modal__tab" type="button" role="tab" data-tab="applications" aria-selected="false">
+                <span class="modal__tab-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 1 4 10c-.8.8-1.2 1.7-1.2 2.7V16H9.2v-.3c0-1-.4-1.9-1.2-2.7A6 6 0 0 1 12 3z"/></svg>
+                </span>
+                <span class="modal__tab-label">生活应用</span>
+              </button>
+              <button class="modal__tab" type="button" role="tab" data-tab="research" aria-selected="false">
+                <span class="modal__tab-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2.2"/><ellipse cx="12" cy="12" rx="9" ry="4.2" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="4.2" transform="rotate(-60 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="4.2"/></svg>
+                </span>
+                <span class="modal__tab-label">学术探究</span>
+              </button>
+            </div>
+
+            <div class="modal__body">
+              <section class="modal__panel is-active" data-panel="discovery" role="tabpanel"></section>
+              <section class="modal__panel" data-panel="reactions" role="tabpanel" hidden></section>
+              <section class="modal__panel" data-panel="applications" role="tabpanel" hidden></section>
+              <section class="modal__panel" data-panel="research" role="tabpanel" hidden></section>
+            </div>
+
+            <div class="modal__footer">
+              <button class="btn-close" type="button" data-close-footer>关闭</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>
