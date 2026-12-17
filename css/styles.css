@@ -138,6 +138,68 @@ body.modal-open {
   touch-action: manipulation;
 }
 
+/* ---------- Fixed page-right snowfall (mirrors left lightning) ---------- */
+
+.page-snow {
+  position: fixed;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: clamp(52px, 5.8vw, 92px);
+  z-index: 2;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.page-snow__defs {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
+
+.page-snow__stage {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.page-snow__flake {
+  position: absolute;
+  top: -40px;
+  color: #dff3ff;
+  opacity: 0;
+  filter: drop-shadow(0 0 3px #bfe6ff);
+  animation: page-snow-fall var(--t) linear infinite;
+  animation-delay: var(--d);
+}
+
+@keyframes page-snow-fall {
+  0% {
+    transform: translate(0, 0) rotate(0);
+    opacity: 0;
+  }
+  8% {
+    opacity: var(--o);
+  }
+  25% {
+    transform: translate(var(--sw), 22vh) rotate(90deg);
+  }
+  50% {
+    transform: translate(0, 44vh) rotate(180deg);
+  }
+  75% {
+    transform: translate(var(--sw), 66vh) rotate(270deg);
+  }
+  92% {
+    opacity: var(--o);
+  }
+  100% {
+    transform: translate(0, 110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
 /* ---------- Shell ---------- */
 
 .app {
@@ -494,9 +556,7 @@ body.modal-open {
   border-radius: var(--radius-card);
   background:
     linear-gradient(145deg, color-mix(in srgb, var(--el-color) 18%, transparent), transparent 55%),
-    rgba(10, 16, 30, 0.55);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
+    rgba(10, 16, 30, 0.72);
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.08),
     0 0 0 0 color-mix(in srgb, var(--el-color) 0%, transparent);
@@ -512,7 +572,6 @@ body.modal-open {
     box-shadow calc(var(--excite-ms) + var(--glow-lag)) var(--ease-out),
     border-color calc(var(--excite-ms) + var(--glow-lag)) ease,
     background calc(var(--excite-ms) + var(--glow-lag)) ease;
-  will-change: transform, filter, box-shadow;
   outline: none;
 }
 
@@ -525,6 +584,7 @@ body.modal-open {
 /* Spectral afterglow: scale settles first, glow hangs longer for a visible trail */
 .element-card.is-cooling {
   z-index: 4;
+  will-change: transform, filter;
   transition:
     transform var(--afterglow-ms) cubic-bezier(0.15, 0.85, 0.25, 1),
     filter calc(var(--afterglow-ms) + var(--glow-lag)) cubic-bezier(0.12, 0.7, 0.2, 1),
@@ -536,12 +596,13 @@ body.modal-open {
 @media (hover: hover) and (pointer: fine) {
   .element-card.is-hot {
     z-index: 6;
+    will-change: transform, filter;
     transform: scale(var(--hot-scale)) translateY(-2px);
     filter: brightness(1.18);
     border-color: color-mix(in srgb, var(--el-color) 92%, white);
     background:
       linear-gradient(145deg, color-mix(in srgb, var(--el-color) 34%, transparent), transparent 55%),
-      rgba(10, 16, 30, 0.55);
+      rgba(10, 16, 30, 0.72);
     box-shadow:
       0 0 28px color-mix(in srgb, var(--el-color) 62%, transparent),
       0 0 48px color-mix(in srgb, var(--el-color) 28%, transparent),
@@ -565,13 +626,14 @@ body.modal-open {
 
 .element-card.is-wave {
   z-index: 7;
+  will-change: transform, filter;
   opacity: 1;
   transform: scale(1.14) translateY(-2px);
   filter: brightness(1.22);
   border-color: color-mix(in srgb, var(--el-color) 92%, white);
   background:
     linear-gradient(145deg, color-mix(in srgb, var(--el-color) 38%, transparent), transparent 55%),
-    rgba(10, 16, 30, 0.55);
+    rgba(10, 16, 30, 0.72);
   box-shadow:
     0 0 26px color-mix(in srgb, var(--el-color) 65%, transparent),
     0 0 44px color-mix(in srgb, var(--el-color) 30%, transparent),
@@ -581,6 +643,7 @@ body.modal-open {
 
 .element-card.is-wave-cool {
   z-index: 5;
+  will-change: transform, filter;
   opacity: 1;
   transition:
     transform 320ms var(--ease-out),

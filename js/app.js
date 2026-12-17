@@ -3,6 +3,7 @@ import { ElementModal } from "./element-modal.js";
 import { initFontSwitcher } from "./font-switcher.js";
 import { mountLabPreviews } from "./lab-previews/index.js";
 import { mountPageLightning } from "./page-lightning.js";
+import { mountPageSnow } from "./page-snow.js";
 
 async function main() {
   const response = await fetch("./data/elements.json");
@@ -25,6 +26,7 @@ async function main() {
 
   mountLabPreviews(document.getElementById("lab-previews"));
   mountPageLightning(document.getElementById("page-lightning"));
+  mountPageSnow(document.getElementById("page-snow"));
 
   document.getElementById("element-count").textContent = String(elements.length);
 }
