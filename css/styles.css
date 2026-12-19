@@ -228,26 +228,50 @@ body.modal-open {
 }
 
 .hero__title {
+  display: inline-block;
   margin: 0;
   font-family: var(--font-display);
   font-size: clamp(1.8rem, 4vw, 2.8rem);
   font-weight: 700;
   letter-spacing: -0.03em;
   line-height: 1.05;
-  /* 7 类元素色：非金属 → 稀有气体 → 碱金属 → 碱土金属 → 类金属 → 卤素 → 贫金属（淡雅化） */
-  background: linear-gradient(
-    105deg,
-    #f0d2bc 0%,
-    #b8cef8 16.5%,
-    #f0b8bc 33%,
-    #f0dba8 50%,
-    #d8e8a8 66.5%,
-    #f0c898 83%,
-    #b0e0d4 100%
-  );
+  /* 7 字对应红橙黄绿蓝靛紫，顶层叠每 5 秒一次的斜向扫光 */
+  background-image:
+    linear-gradient(
+      110deg,
+      transparent 44%,
+      rgba(255, 255, 255, 0.92) 50%,
+      transparent 56%
+    ),
+    linear-gradient(
+      90deg,
+      rgba(255, 82, 99, 0.8) 0%,
+      rgba(255, 82, 99, 0.8) 7.14%,
+      rgba(255, 158, 68, 0.8) 21.43%,
+      rgba(255, 217, 74, 0.8) 35.71%,
+      rgba(74, 227, 140, 0.8) 50%,
+      rgba(66, 184, 255, 0.8) 64.29%,
+      rgba(107, 116, 255, 0.8) 78.57%,
+      rgba(194, 100, 255, 0.8) 92.86%,
+      rgba(194, 100, 255, 0.8) 100%
+    );
+  background-size: 300% 100%, 100% 100%;
+  background-position: 100% 0, 0 0;
+  background-repeat: no-repeat;
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
+  animation: hero-title-sheen 5s ease-in-out infinite;
+}
+
+@keyframes hero-title-sheen {
+  0% {
+    background-position: 100% 0, 0 0;
+  }
+  25%,
+  100% {
+    background-position: 0% 0, 0 0;
+  }
 }
 
 .hero__desc {
@@ -367,9 +391,9 @@ body.modal-open {
 .table-scroll {
   overflow-x: auto;
   overflow-y: visible;
-  /* Room so tooltips above the first row are not clipped by the scrollport */
-  padding: 5.25rem 0.35rem 0.9rem;
-  margin: -4.7rem -0.35rem -0.35rem;
+  /* Room so tooltips above the first row and on edge columns are not clipped / don't trigger H-scroll */
+  padding: 5.25rem 0.65rem 0.9rem;
+  margin: -4.7rem -0.65rem -0.35rem;
   -webkit-overflow-scrolling: touch;
 }
 
@@ -711,6 +735,28 @@ body.modal-open {
 .tooltip.is-visible {
   opacity: 1;
   transform: translate3d(-50%, 0, 0) scale(1);
+}
+
+.tooltip--align-left {
+  left: -4px;
+  right: auto;
+  transform: translate3d(0, 6px, 0) scale(0.96);
+  transform-origin: left bottom;
+}
+
+.tooltip--align-left.is-visible {
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+.tooltip--align-right {
+  left: auto;
+  right: -4px;
+  transform: translate3d(0, 6px, 0) scale(0.96);
+  transform-origin: right bottom;
+}
+
+.tooltip--align-right.is-visible {
+  transform: translate3d(0, 0, 0) scale(1);
 }
 
 .tooltip__symbol {

@@ -20,6 +20,26 @@ const FONTS = [
     label: "Sora",
     family: '"Sora", "Segoe UI", sans-serif',
   },
+  {
+    id: "orbitron",
+    label: "Orbitron · 科幻星际",
+    family: '"Orbitron", "Segoe UI", sans-serif',
+  },
+  {
+    id: "chakra-petch",
+    label: "Chakra Petch · 机甲工业",
+    family: '"Chakra Petch", "Segoe UI", sans-serif',
+  },
+  {
+    id: "cinzel",
+    label: "Cinzel · 古典铭文",
+    family: '"Cinzel", Georgia, serif',
+  },
+  {
+    id: "playfair-display",
+    label: "Playfair · 优雅衬线",
+    family: '"Playfair Display", Georgia, serif',
+  },
 ];
 
 const STORAGE_KEY = "periodic-table:display-font";

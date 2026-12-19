@@ -34,6 +34,11 @@ export class Tooltip {
       </div>
     `;
 
+    // Align edge columns so tooltips don't overflow horizontally
+    const col = Number(anchorEl.style.gridColumn || element.group);
+    this.el.classList.toggle("tooltip--align-left", col === 1);
+    this.el.classList.toggle("tooltip--align-right", col === 18);
+
     // Live inside the card so scroll/scale keep relative position locked above it
     anchorEl.appendChild(this.el);
     this.el.hidden = false;
